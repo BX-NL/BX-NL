@@ -130,9 +130,9 @@
 
 0.Other
 
->如果你闲着没事，还和我有相同的想法，欢迎完善以上的创意
+>如果你闲着没事，还和我有相同的想法，欢迎完善以上的创意。
 >
->If you're idle and have the same idea as me, you're welcome to refine the above ideas
+>If you're idle and have the same idea as me, you're welcome to refine the above ideas.
 
 ---
 
